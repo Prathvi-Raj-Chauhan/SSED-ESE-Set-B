@@ -5,8 +5,8 @@
 
 | Student Details | Information |
 |---|---|
-| Name | |
-| University Roll Number | |
+| Name |Prathvi Raj Chauhan |
+| University Roll Number | 202401100400145|
 | Course Code | AI316B |
 | Question Set | B |
 | Maximum Marks | 100 |
